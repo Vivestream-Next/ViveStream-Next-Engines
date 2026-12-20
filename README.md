@@ -4,7 +4,7 @@ Automated high-efficiency repackager and distribution hub for the core binary en
 
 ## 🚀 Overview
 
-ViveStream Next requires a specialized suite of runtime binaries for media acquisition, stream remuxing, dynamic extraction, and transcript alignment. This repository automatically pulls, strips, optimizes, and bundles these dependencies every 12 hours via GitHub Actions.
+ViveStream Next requires a specialized suite of runtime binaries for media acquisition, stream remuxing, dynamic extraction, and transcript alignment. This repository automatically pulls, strips, optimizes, and bundles these dependencies every 24 hours via GitHub Actions.
 
 ### 📦 Included Engines
 
